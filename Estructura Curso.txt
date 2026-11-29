@@ -1,0 +1,20 @@
+Curso-Python-Diciembre/
+│
+├── 01_fundamentos/
+│   ├── variables.py
+│   ├── tipos_datos.py
+│   └── operadores.py
+│
+├── 02_condicionales/
+│   ├── if.py
+│   └── ejercicios.py
+│
+├── 03_bucles/
+│
+├── 04_funciones/
+│
+├── 05_listas_y_diccionarios/
+│
+├── proyectos/
+│
+└── README.md

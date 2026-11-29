@@ -1,0 +1,11 @@
+Tu ciclo de trabajo con Git
+1. Modificar
+   Editas tus archivos Python o JavaScript.
+2. Revisar
+   git status
+3. Preparar
+   git add .
+4. Guardar versión
+   git commit -m "Descripción del cambio"
+5. Publicar
+   git push
