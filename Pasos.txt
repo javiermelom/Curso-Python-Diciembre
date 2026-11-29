@@ -9,3 +9,186 @@ Tu ciclo de trabajo con Git
    git commit -m "Descripción del cambio"
 5. Publicar
    git push
+
+
+
+1. Configurar tu identidad
+git config --global user.email "tu_correo_de_github"
+Ejemplo:
+git config --global user.email "correo@gmail.com"
+Utiliza el correo que aparece en tu cuenta de GitHub o 
+el correo privado de GitHub si tienes habilitada esa opción.
+
+2. Configurar algunos parámetros recomendados
+Ahora ejecuta estos comandos:
+git config --global init.defaultBranch main
+Esto establece main como nombre de la rama principal de tus 
+proyectos.
+git config --global core.autocrlf true
+Esto ayuda a gestionar correctamente los saltos de línea entre 
+Windows y otros sistemas operativos.
+
+Finalmente:
+git config --global core.editor "code --wait"
+Esto permite utilizar VS Code como editor para los mensajes de 
+Git cuando sea necesario.
+
+3. Verificar que la configuración quedó guardada
+Ejecuta:
+git config --global --list
+
+Deberías encontrar algo parecido a esto:
+user.name=Tu Nombre
+user.email=tu_correo
+init.defaultbranch=main
+core.autocrlf=true
+core.editor=code --wait
+
+Comprueba también que Git Credential Manager esté disponible:
+git credential-manager --version
+Este componente nos ayudará a iniciar sesión en GitHub sin tener 
+que escribir una contraseña cada vez.
+4. Preparar la conexión con GitHub
+Vamos a utilizar la autenticación mediante navegador, que es una 
+opción cómoda y segura.
+Cuando hagamos nuestro primer envío a GitHub (git push), 
+Git Credential Manager normalmente abrirá el navegador para 
+autorizar tu cuenta.
+
+
+
+6. Tu primera práctica con Git
+Cuando termines los pasos anteriores, vamos a crear nuestro primer 
+repositorio local.
+Abre Git Bash y ejecuta:
+cd ~/Desktop/Aprendizaje_Programacion
+Si tu carpeta está en otra ubicación, utiliza su ruta real. 
+También puedes abrirla desde VS Code y seleccionar Terminal → 
+New Terminal.
+
+Después ejecuta:
+git init
+Esto convierte tu carpeta en un repositorio Git.
+
+Ahora:
+git status
+Este comando te mostrará los archivos que Git ha detectado.
+Todavía no vamos a subir nada a internet. Primero comprobaremos 
+que el repositorio local funciona correctamente.
+
+
+
+
+Paso 5. Crear tu primer commit
+Primero vamos a guardar una versión inicial de tus proyectos 
+Python y JavaScript.
+1. Comprueba el estado de tu repositorio
+Abre VS Code y asegúrate de tener abierta la carpeta principal:
+Aprendizaje_Programacion
+
+En la terminal Git Bash ejecuta:
+git status
+Este comando permite conocer qué archivos están pendientes de guardar.
+
+Deberías encontrar tus archivos:
+Python/prueba.py
+JavaScript/prueba.js
+
+Y también .gitignore, si ya lo creaste.
+2. Preparar los archivos para guardarlos
+Ejecuta:
+git add .
+¿Qué significa?
+- git: estamos utilizando Git.
+- add: preparamos archivos para guardarlos.
+- .: seleccionamos todos los archivos no excluidos por .gitignore 
+dentro del proyecto.
+Ahora vuelve a ejecutar:
+git status
+Los archivos deberían aparecer como preparados para confirmar.
+
+Concepto importante: STAGING AREA
+Es el área intermedia donde seleccionas qué cambios quieres incluir 
+en una versión del proyecto.
+3. Crear tu primer commit
+Ahora vamos a guardar oficialmente nuestra primera versión.
+Ejecuta:
+git commit -m "Primer proyecto de aprendizaje Python y JavaScript"
+Un commit es una fotografía de los cambios que has decidido guardar.
+
+Por ejemplo, si mañana modificas tu programa Python, podrás guardar 
+otra versión sin perder el historial anterior.
+Comprueba que se guardó:
+git log --oneline
+Deberías ver tu primer commit en la lista.
+
+
+
+Paso 6. Crear tu primer repositorio en GitHub
+Ahora vamos a publicar tu proyecto en internet.
+1. Crear el repositorio
+Abre:
+Crear un nuevo repositorio en GitHubCompleta los datos así:
+Configuración recomendada
+Repository nameAprendizaje_Programacion
+DescriptionMi formación en desarrollo de software con Python 
+y JavaScript.
+VisibilidadPublic
+Cualquiera podrá ver tus proyectos. Es útil para construir 
+un portafolio.
+
+Importante:
+- No marques Add a README file.
+- No selecciones .gitignore.
+- No agregues una licencia por ahora.
+Esto evita conflictos con el repositorio que ya creaste 
+en tu computador.
+
+Pulsa Create repository.
+2. Conectar VS Code con GitHub
+GitHub te mostrará una dirección HTTPS similar a esta:
+https://github.com/TU-USUARIO/Aprendizaje_Programacion.git
+Copia la dirección que aparezca en tu cuenta.
+
+En la terminal de VS Code ejecuta:
+git remote add origin https://github.com/TU-USUARIO/Aprendizaje_Programacion.git
+
+Reemplaza la dirección de ejemplo por la tuya.
+¿Qué estamos haciendo?
+- remote: configuramos un repositorio remoto.
+- add: agregamos una conexión.
+- origin: es el nombre convencional de esa conexión.
+- La URL: identifica tu repositorio en GitHub.
+Comprueba la conexión:
+git remote -v
+
+Deberías encontrar dos líneas: una para fetch y otra para push.
+Paso 7. Publicar tu proyecto
+Último paso de esta práctica
+Ejecuta:
+git push -u origin main
+
+Este comando realiza tres acciones:
+1. Envía tus archivos y commits a GitHub.
+2. Publica la rama main.
+3. Establece una relación entre tu rama local y la remota 
+para futuros envíos.
+Si aparece una ventana de autenticación, autoriza Git Credential
+Manager desde tu navegador e inicia sesión en GitHub.
+
+Cuando termine, abre tu repositorio en GitHub y verifica que 
+aparezcan las carpetas Python y JavaScript.
+8. Aprende el flujo de trabajo que utilizarás siempre
+Estos serán tus comandos fundamentales:
+Tu ciclo de trabajo con Git
+1. Modificar
+   Editas tus archivos Python o JavaScript.
+2. Revisar
+   git status
+3. Preparar
+   git add .
+4. Guardar versión
+   git commit -m "Descripción del cambio"
+5. Publicar
+   git push
+Este proceso será una parte habitual de tu trabajo como desarrollador.
