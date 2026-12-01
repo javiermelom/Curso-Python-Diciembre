@@ -37,23 +37,90 @@ Finalmente, mostrat en pantalla un mesaje amigable usando f-strings """
 
 #Ejemplo de estructura condicional con mas condiciones y operador logico
 # Operador logico and
-edad = int(input("Ingresa tu edad: "))
-entrada = True
+# edad = int(input("Ingresa tu edad: "))
+# entrada = True
 
-if edad >= 18 and entrada == True:
-    print("Bienvenido a la discoteca")
-else:
-    print("No puedes pasar")
+# if edad >= 18 and entrada == True:
+#     print("Bienvenido a la discoteca")
+# else:
+#     print("No puedes pasar")
 
 
 # Operador logico or
-edad = int(input("Ingresa tu edad: "))
-entrada = False
+# edad = int(input("Ingresa tu edad: "))
+# entrada = False
 
-if edad >= 18 or entrada == True:
-    print("Bienvenido a la discoteca")
-else:
-    print("No puedes pasar")
+# if edad >= 18 or entrada == True:
+#     print("Bienvenido a la discoteca")
+# else:
+#     print("No puedes pasar")
     
     
 # Condiciones Anidadas
+# nombre = input("Ingrese su Nombre: ")
+# edad = int(input("Ingresa tu edad: "))
+
+# if edad >= 18:
+#     print("Adelante, ahora muestra tu entrada VIP")
+#     entrada_vip = input("¿Eres VIP? (Si/No): ")
+#     if entrada_vip == "Si":
+#         print("Bienvenido a VIP")
+#         solicitud_carta = input("Deseas ver la carta? (Si/No): ")
+#         if solicitud_carta == "Si":
+#             print("=== MENU DE LA CARTA ===")
+#             print("1. Ceviche")
+#             print("2. Coctel")
+#             print("3. Bandeja Paisa")
+#             print("4. Tacos")
+#             print("5. Picante de Huevo")
+#             print("6. Salir")
+#             opcion_menu = int(input(f"Ingrese la opcion señor {nombre} \n"))
+            
+#             if opcion_menu == 1:
+#                 print("Aqui tiene su ceviche")
+#             elif opcion_menu == 2:
+#                 print("Aqui tiene su coctel")
+#             elif opcion_menu == 3:
+#                 print("Aqui tiene su bandeja paisa")
+#             elif opcion_menu == 4:
+#                 print("Aqui tiene sus tacos")
+#             elif opcion_menu == 5:
+#                 print("Aqui tiene su picante de huevo")
+#             elif opcion_menu == 6:
+#                 print(f"Adios señor {nombre}")
+#             else:
+#                 print("Ingresa una opcion de menu")
+                
+#         else:
+#             print(f"De acuerdo señor{nombre}")
+#             print("Adios")
+#     else:
+#         print("No puedes entrar a sala VIP")
+# else:
+#     print("Eres menor de edad")
+    
+
+
+#Tema 09: Bucles
+#Blucle While
+
+#Forma 1 de salir de un Bucle
+# numero = 0
+# while numero < 5:
+#     print(numero)
+#     numero +=1
+
+
+#Forma 2 de salir de un Bucle
+numero = 0
+while numero < 5:
+    print(numero)
+    numero +=1
+    
+    if numero == 3:
+        break
+
+
+# Pendiente en bucle while
+# Pass
+# Continue
