@@ -123,4 +123,42 @@ while numero < 5:
 
 # Pendiente en bucle while
 # Pass
+""" pass es una instrucción que le indica a Python que no haga absolutamente nada.
+Se utiliza cuando necesitamos escribir una estructura de código, pero todavía
+no queremos desarrollar su contenido. 
+
+Ejemplo1 Util dentro de condicional:
+edad = 20
+if edad >= 18:
+    pass
+print("Programa finalizado")
+
+
+Ejemplo2 Creando una Función pendiente:
+def registrar_usuario():
+    pass
+print("Sistema iniciado")
+"""
+
 # Continue
+""" continue es una instrucción que permite saltar la iteración actual de un ciclo y
+pasar directamente a la siguiente. Se utiliza principalmente en los ciclos for y while.
+A diferencia de pass, continue sí modifica el comportamiento del ciclo.
+
+Ejemplo 1: utilizando continue en un ciclo for
+Imagina que queremos imprimir los números del 1 al 5, pero queremos saltarnos el número 3.
+
+for numero in range(1, 6):
+    if numero == 3:
+        continue
+    print(numero) 
+    
+    
+Ejemplo 2: utilizando continue con números pares
+Supongamos que queremos imprimir únicamente los números impares del 1 al 10
+
+for numero in range(1, 11):
+    if numero % 2 == 0:
+        continue
+    print(numero)
+"""
